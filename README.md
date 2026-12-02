@@ -1,7 +1,7 @@
 # Image Classification: Normal NN (From Scratch) vs. PyTorch CNN
 
 ## Overview
-This project starts with a **Normal Neural Network implemented from scratch** and progresses to a **PyTorch Convolutional Neural Network (CNN)** to improve image classification accuracy on `32x32x3` images (~861 total samples).
+This project starts with a **Normal Neural Network implemented from scratch** and progresses to a **PyTorch Convolutional Neural Network (CNN)** to improve image classification accuracy on `64x64x3` images (~861 total samples).
 
 ## Model Comparison
 | Model | Train Accuracy | Test Accuracy |
