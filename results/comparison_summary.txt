@@ -1,0 +1,18 @@
+Normal NN (From Scratch): 
+- Train Acc = 88.27%
+- Test Acc = 66.00%
+
+PyTorch CNN: 
+- Train Acc = 93.98%
+- Test Acc = 84.00%
+
+Key Changes: 
+- Spatial convolution + pooling.
+- learning rate & regularization tuning.
+- train/test evaluation.
+
+Optimization & Hyperparameters:
+- Initialization : Used He initialization for both models.
+- Learning Rate (alpha): Tuned step size for steady convergence without oscillation ---> (0.002 | 0.001)
+- Regularization (lambda / weight decay): Penalizes large weights to reduce overfitting and support generalization ---> (0.5 | 0.0001)
+- Optimization (GD): Compared gradient descent dynamics across scratch training and PyTorch mini-batch optimization with Adam optimizer.
