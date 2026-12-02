@@ -20,4 +20,4 @@ This project starts with a **Normal Neural Network implemented from scratch** an
 - `results/comparison_summary.txt` — Full summary of metrics and hyperparameter settings.
 - `results/normal_nn_accuracies.png` & `results/normal_nn_curves.png` — Scratch Normal NN training metrics.
 - `results/pytorch_cnn_accuracies.png` & `results/pytorch_cnn_curves.png` — PyTorch CNN training metrics.
--
+
