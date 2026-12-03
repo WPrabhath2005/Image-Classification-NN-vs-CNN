@@ -11,7 +11,7 @@ This project documents an iterative image classification workflow on `64x64x3` i
 ## Model Comparison
 | Model | Train Accuracy | Test Accuracy |
 | :--- | :---: | :---: |
-| **Normal NN (From Scratch)** | **80.27%** | **66.00%** |
+| **Normal NN (From Scratch)** | **88.27%** | **66.00%** |
 | **PyTorch CNN** | **93.98%** | **84.00%** |
 
 > **Note on Reproducibility:** The metrics and plots in `results/` reflect a specific recorded training run. Because model weights and biases are initialized randomly and the weights from that run were not saved separately, subsequent runs may produce slightly different accuracy values and training curves.
