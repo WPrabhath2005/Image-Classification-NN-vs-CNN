@@ -2,7 +2,7 @@ Normal NN (From Scratch):
 - Train Acc = 88.27%
 - Test Acc = 66.00%
 
-PyTorch CNN: 
+PyTorch CNN (One of the best improvements): 
 - Train Acc = 93.98%
 - Test Acc = 84.00%
 
